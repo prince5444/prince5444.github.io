@@ -14,10 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const typingElement = document.getElementById('typing-text');
   const roles = [
-    'Full Stack PHP Developer',
-    'Laravel & CodeIgniter Expert',
-    'REST API Engineer',
-    'WordPress Specialist',
+    'Senior PHP Developer | Laravel | Docker | Redis | REST APIs'
   ];
 
   let roleIndex = 0;
@@ -37,6 +34,11 @@ document.addEventListener('DOMContentLoaded', () => {
       charIndex -= 1;
       setTimeout(typeLoop, 50);
     } else {
+      // If there's only one role (strong headline), stop after typing it fully.
+      if (roles.length === 1 && !isDeleting && charIndex === currentRole.length) {
+        return;
+      }
+
       isDeleting = !isDeleting;
       if (!isDeleting) {
         roleIndex = (roleIndex + 1) % roles.length;

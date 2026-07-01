@@ -152,7 +152,8 @@ a {
 .contact-card,
 .contact-form,
 .stat-card,
-.skill-card {
+.skill-card,
+.learning-card {
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 20px;
@@ -168,7 +169,8 @@ a {
 .contact-card:hover,
 .contact-form:hover,
 .stat-card:hover,
-.skill-card:hover {
+.skill-card:hover,
+.learning-card:hover {
   transform: translateY(-6px);
   border-color: rgba(255, 107, 51, 0.45);
 }
@@ -199,6 +201,37 @@ a {
 .about-card ul li:last-child,
 .contact-links li:last-child {
   border-bottom: 0;
+}
+
+.learning-card {
+  padding: 2rem;
+}
+
+.learning-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.learning-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  padding: 0.95rem 1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.learning-item i {
+  color: var(--accent-2);
+  margin-top: 0.2rem;
+}
+
+.learning-item span {
+  color: #e2e8f0;
 }
 
 .skill-group-card,
