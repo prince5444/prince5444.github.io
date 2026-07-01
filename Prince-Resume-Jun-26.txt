@@ -1,0 +1,156 @@
+PRINCE PRAJAPATI
+PHP Developer | Laravel | CodeIgniter | REST APIs | Redis | Docker | Backend Architecture
+Gurgaon, Haryana, India | +91 9889675444 | sur.pri3@gmail.com | dev.prince1504@gmail.com
+LinkedIn: https://www.linkedin.com/in/prince-prajapati-india
+
+PROFESSIONAL SUMMARY
+Senior PHP Developer with 6+ years of experience in designing, developing, and maintaining scalable web
+applications using Core PHP, Laravel, CodeIgniter, WordPress, and MySQL. Skilled in REST API development, JWT
+authentication, payment gateway integration, Redis caching, Docker, Cloudflare, cron automation, debugging, and
+performance optimization. Experienced in handling live production servers, Linux environments, Git workflows,
+third-party API integrations, and backend automation tools.
+
+TECHNICAL SKILLS
+Languages:
+
+PHP, JavaScript, HTML5, CSS3, JSON, XML
+
+Frameworks:
+
+Laravel, CodeIgniter
+
+CMS / eCommerce:
+
+WordPress, WooCommerce, Magento
+
+Database:
+
+MySQL
+
+Frontend:
+
+jQuery, AJAX, Bootstrap
+
+Tools & Platforms:
+
+Git, Docker, Postman, FileZilla, VS Code
+
+Server & DevOps:
+
+Linux (SSH), Cloudflare, Redis, Cron Jobs, Docker
+
+Other Skills:
+
+REST APIs, Payment Gateway Integration, JWT Authentication, API Integration,
+Debugging & Logging, MVC Architecture, OOPs Concepts, SDLC
+
+Professional Experience
+SphereIndia Solution Services Pvt. Ltd. — Senior PHP Developer
+•
+•
+•
+•
+•
+•
+•
+
+Feb 2024 – Present
+
+Lead backend development for enterprise-level PHP/Laravel web applications serving thousands of concurrent users.
+Architect and implement REST API endpoints consumed by mobile and third-party applications.
+Design and optimize complex MySQL queries and database schemas, reducing query execution time by up to 40%.
+Integrate payment gateways (Stripe) and third-party services including CRM and marketing APIs.
+Configure and manage cron-based automation systems for data processing and scheduled reporting.
+Perform code reviews, identify bottlenecks, and resolve production incidents with minimal downtime.
+Collaborate with front-end developers and product managers to deliver features on schedule.
+
+Rudra Technology Pvt. Ltd. — PHP Developer
+
+Apr 2022 – Jan 2024
+
+• Developed and maintained full-stack web applications using Core PHP, Laravel, and CodeIgniter frameworks.
+• Built student management and coaching platform (Lakshya English Coaching) with registration, test management, and
+reporting modules.
+• Created reusable backend modules for user authentication, role-based access control, and dynamic content management.
+• Integrated REST APIs for data exchange between web applications and external services.
+• Participated in requirement analysis, sprint planning, and daily standups using Agile/Scrum methodology.
+
+Samaarambh Techno Management Pvt. Ltd. — Junior PHP Developer
+•
+•
+•
+•
+
+Feb 2019 – Mar 2022
+
+Developed dynamic web applications using Core PHP and CodeIgniter under senior developer mentorship.
+Built and customized WordPress and WooCommerce websites for eCommerce clients.
+Wrote clean, well-documented PHP code following MVC architecture patterns.
+Performed bug fixing, UI enhancements, and feature additions for existing client projects.
+
+• Gained hands-on experience in MySQL database design, AJAX interactions, and Git version control.
+
+KEY PROJECTS
+The BER (theber.com) — PHP Developer
+Tech: Core PHP, MySQL, WordPress, Stripe, REST API
+• Built a real estate platform featuring REST API integrations, Stripe payment gateway, automated cron jobs, reporting
+modules, and database optimization for high-volume data.
+
+Lakshya English Coaching (lakshyaenglishtests.com.au) — PHP Developer
+Tech: CodeIgniter, MySQL
+• Developed a full coaching management system with student registration, online test management, and database-driven
+reporting.
+
+SwanBazaar (swanbazaar.com) — Magento Developer
+Tech: Magento, PHP, MySQL
+• Customized Magento eCommerce platform, managed product catalog, and implemented feature enhancements for
+improved user experience.
+
+Hub63 (hub63.se) — WooCommerce Developer
+Tech: WordPress, WooCommerce, Cloudflare
+• Managed WooCommerce store operations, applied performance optimizations via Cloudflare, and handled regular
+maintenance updates.
+
+PCT Members (pctmembers.com) — PHP Developer
+Tech: Core PHP, MySQL
+• Built a product catalog and deals mobile-ready web app with geo-restriction features.
+
+Nimitta Life (nimitta.life) — WordPress Developer
+Tech: WordPress, PHP
+• Developed a responsive doctor introduction and appointment website with content management capabilities.
+
+Liberty Center (libertycenter.org) — Web Developer
+Tech: WordPress, HTML/CSS
+• Performed content updates and UI enhancements to improve user experience and site performance.
+
+CORE COMPETENCIES
+• Backend Application Development
+• REST API Development & Integration
+• Database Design & Query Optimization
+• Payment Gateway Integration (Stripe, Razor pay, PayPal)
+• Cron Job Automation & Scheduling
+• Performance Optimization & Scalability
+• Debugging & Root Cause Analysis
+• MVC Architecture & SDLC
+• Agile / Scrum Methodology
+• Cross-functional Team Collaboration
+• Production Support & Deployment Handling
+• Server & Application Monitoring
+
+EDUCATION
+B.Sc. Computer Science — University of Lucknow
+
+2018
+
+Intermediate (Science) — UP Board
+
+2015
+
+High School — UP Board
+
+2013
+
+LANGUAGES
+English (Professional Proficiency) • Hindi (Native)
+
+
