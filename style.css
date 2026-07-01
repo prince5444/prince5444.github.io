@@ -330,6 +330,12 @@ a {
   color: var(--accent-2);
 }
 
+.project-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
 .project-card {
   overflow: hidden;
 }
