@@ -76,19 +76,24 @@ document.addEventListener('DOMContentLoaded', () => {
   portrait.addEventListener('pointerleave', resetTilt);
   tilt.addEventListener('change', resetTilt);
 
-  document.querySelectorAll('.skill-group-card').forEach(group => {
+  const skills = document.querySelector('#skills');
+  skills.querySelectorAll('.skill-group-card').forEach(group => {
     const note = document.createElement('p');
     note.className = 'skill-note';
     note.setAttribute('role', 'status');
     group.append(note);
-    group.addEventListener('click', event => {
-      const item = event.target.closest('.tech-item');
-      if (!item) return;
-      const selected = group.querySelector('[aria-pressed="true"]');
-      selected?.setAttribute('aria-pressed', 'false');
-      item.setAttribute('aria-pressed', String(selected !== item));
-      note.textContent = selected === item ? '' : item.dataset.note;
-    });
+  });
+  skills.addEventListener('click', event => {
+    const item = event.target.closest('.tech-item');
+    if (!item) return;
+    const selected = skills.querySelector('.tech-item[aria-pressed="true"]');
+    if (selected) {
+      selected.setAttribute('aria-pressed', 'false');
+      selected.closest('.skill-group-card').querySelector('.skill-note').textContent = '';
+      if (selected === item) return;
+    }
+    item.setAttribute('aria-pressed', 'true');
+    item.closest('.skill-group-card').querySelector('.skill-note').textContent = item.dataset.note;
   });
   const name = document.querySelector('.intro h1');
   const words = name.textContent.trim().split(/\s+/);
