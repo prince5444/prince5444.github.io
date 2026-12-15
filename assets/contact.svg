@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380">
+  <defs>
+    <linearGradient id="purple" x2=".25" y2="1">
+      <stop stop-color="#c3a0ff"/><stop offset=".52" stop-color="#9261f1"/><stop offset="1" stop-color="#5c2bc1"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#eadffb"/>
+    </linearGradient>
+    <radialGradient id="gold" cx=".3" cy=".2" r=".86">
+      <stop stop-color="#ffe6a1"/><stop offset=".5" stop-color="#ffae51"/><stop offset="1" stop-color="#de6826"/>
+    </radialGradient>
+    <filter id="shade" x="-40%" y="-40%" width="180%" height="200%">
+      <feDropShadow dx="1" dy="10" stdDeviation="7" flood-color="#331063" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <style>
+    @keyframes float-mail {
+      50% { transform: translateY(-13px) rotate(2deg); }
+    }
+    @keyframes shadow {
+      50% { transform: scaleX(.86); opacity: .08; }
+    }
+    @keyframes peek {
+      35%, 65% { transform: translateY(-16px); }
+    }
+    @keyframes heartbeat {
+      10%, 28% { transform: scale(1.13); }
+      0%, 19%, 40%, 100% { transform: scale(1); }
+    }
+    @keyframes sparkle {
+      50% { transform: rotate(45deg) scale(.7); opacity: .55; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .mail, .shadow, .heart, .spark, .bubble, circle {
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .mail { animation: float-mail 5s ease-in-out infinite; }
+      .shadow { animation: shadow 5s ease-in-out infinite; }
+      .letter { animation: peek 5s ease-in-out infinite; }
+      .bubble { animation: float-mail 3.6s ease-in-out -1s infinite; }
+      .heart { animation: heartbeat 3.6s ease-in-out infinite; }
+      .spark { animation: sparkle 3s ease-in-out infinite; }
+      circle { animation: float-mail 4s ease-in-out infinite; }
+      circle:last-of-type { animation-delay: -2s; }
+    }
+  </style>
+  <ellipse class="shadow" cx="215" cy="337" rx="135" ry="14" fill="#492281" opacity=".14"/>
+  <g class="mail">
+  <g transform="rotate(-9 210 190)" filter="url(#shade)">
+    <path d="M63 155 194 48Q211 34 230 48L361 155V287H63Z" fill="url(#purple)" stroke="#ad89fa" stroke-width="7" stroke-linejoin="round"/>
+    <g class="letter">
+      <rect x="98" y="85" width="228" height="185" rx="19" fill="url(#paper)" stroke="#fff" stroke-width="5"/>
+      <path d="M134 125H232M134 151H287M134 177H245" stroke="#c6adef" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <path d="M60 155 212 243 364 155V285Q364 311 338 311H86Q60 311 60 285Z" fill="url(#purple)"/>
+    <path d="M65 295 193 210Q211 198 230 210L358 295Q354 311 335 311H87Q70 311 65 295" fill="url(#purple)"/>
+    <path d="M70 291 194 210Q211 198 230 210L353 291" fill="none" stroke="#d4baff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g class="bubble">
+  <g filter="url(#shade)" transform="rotate(12 339 87)">
+    <rect x="279" y="34" width="120" height="92" rx="31" fill="url(#gold)"/>
+    <path d="M302 114V143L340 119" fill="#e97b31" stroke="#e97b31" stroke-width="7" stroke-linejoin="round"/>
+    <path class="heart" d="M302 71Q310 60 322 70L339 86 356 70Q369 60 376 71Q388 84 339 111Q290 84 302 71" fill="#fff9f2"/>
+  </g>
+  </g>
+  <circle cx="56" cy="79" r="18" fill="url(#gold)"/>
+  <circle cx="399" cy="244" r="12" fill="url(#purple)"/>
+  <path class="spark" d="M49 239Q49 264 23 264Q49 264 49 291Q49 264 76 264Q49 264 49 239" fill="#51d0a5" stroke="#51d0a5" stroke-linejoin="round" stroke-width="7"/>
+</svg>

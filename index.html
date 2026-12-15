@@ -5,25 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Prince Prajapati is a PHP Developer with 6+ years of experience in Laravel, CodeIgniter, WordPress, REST APIs, Redis, Docker, and backend architecture."
+      content="Prince Prajapati is a PHP Developer with 7+ years of experience in Laravel, CodeIgniter, WordPress, REST APIs, Redis, Docker, and backend architecture."
     />
     <meta name="author" content="Prince Prajapati" />
-    <link rel="icon" type="image/png" href="favicon.png" />
-    <meta property="og:title" content="Prince Prajapati - PHP Developer" />
-    <meta property="og:description" content="6+ years of experience in PHP, Laravel, CodeIgniter, WordPress, MySQL, Docker, and REST APIs." />
-    <meta property="og:image" content="https://prince5444.github.io/assets/profile-preview.png" />
-    <meta property="og:url" content="https://prince5444.github.io" />
+    <link rel="icon" type="image/svg+xml" href="assets/pp.svg" />
+    <link rel="canonical" href="https://prince5444.github.io/" />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://prince5444.github.io/" />
+    <meta property="og:site_name" content="Prince Prajapati" />
+    <meta property="og:title" content="Prince Prajapati | PHP Developer" />
+    <meta property="og:description" content="7+ years building web applications, REST APIs and payment integrations with PHP and Laravel. Explore my projects and resume." />
+    <meta property="og:image" content="https://prince5444.github.io/assets/prince-portfolio-v2.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Prince Prajapati, PHP Developer with 7+ years of experience, alongside his clay portrait." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Prince Prajapati - PHP Developer" />
-    <meta name="twitter:description" content="PHP Developer Portfolio" />
-    <meta name="twitter:image" content="https://prince5444.github.io/assets/profile-preview.png" />
+    <meta name="twitter:title" content="Prince Prajapati | PHP Developer" />
+    <meta name="twitter:description" content="7+ years building web applications, REST APIs and payment integrations with PHP and Laravel. Explore my projects and resume." />
+    <meta name="twitter:image" content="https://prince5444.github.io/assets/prince-portfolio-v2.png" />
+    <meta name="twitter:image:alt" content="Prince Prajapati, PHP Developer with 7+ years of experience, alongside his clay portrait." />
     <title>Prince Prajapati | PHP Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Manrope:wght@400;500;600&amp;family=Space+Grotesk:wght@700&amp;display=swap"
       rel="stylesheet"
     />
     <link
@@ -34,18 +41,24 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
       rel="stylesheet"
     />
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'dark') {
+          document.documentElement.dataset.bsTheme = 'dark';
+        }
+      } catch {}
+    </script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="page-loader" id="page-loader">
-      <div class="loader-ring"></div>
-    </div>
-
     <header class="sticky-top">
-      <nav class="navbar navbar-expand-lg navbar-dark bg-dark-glass">
+      <div class="scroll-progress" aria-hidden="true"></div>
+      <nav class="navbar navbar-expand-lg">
         <div class="container">
-          <a class="navbar-brand fw-bold text-accent" href="#home">Prince</a>
+          <a class="navbar-brand fw-bold text-accent" href="#home"><img src="assets/pp.svg" alt="" width="44" height="44" /> Prince</a>
+          <button id="theme" class="clay-control" type="button" aria-label="Dark mode" aria-pressed="false">
+            <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+          </button>
           <button
             class="navbar-toggler"
             type="button"
@@ -58,14 +71,14 @@
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-            <ul class="navbar-nav gap-lg-3">
+            <ul class="navbar-nav gap-xl-3 gap-lg-1">
               <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
               <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
               <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
               <li class="nav-item"><a class="nav-link" href="#learning">Learning</a></li>
               <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-              <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Let&apos;s talk <i class="bi bi-arrow-up-right"></i></a></li>
             </ul>
           </div>
         </div>
@@ -73,39 +86,193 @@
     </header>
 
     <main id="home">
-      <section class="hero-section d-flex align-items-center">
+      <section class="hero-section">
+        <div class="container intro">
+          <div>
+            <p class="availability">Open for opportunities</p>
+            <h1>Prince <span>Prajapati</span></h1>
+            <h2><span class="php-badge">PHP</span> <span class="role-word">Developer<svg viewBox="0 0 150 14" aria-hidden="true">
+              <path pathLength="1" d="M4 10 Q67 -2 146 6 Q105 5 65 11" />
+            </svg></span></h2>
+            <p class="hero-tagline">I turn ideas into scalable <span>web applications</span>, powerful <span>APIs</span>, and reliable <span>backend systems</span>.</p>
+            <div class="actions">
+              <a href="#projects" class="btn btn-primary">View projects <i class="bi bi-arrow-down-right"></i></a>
+              <a href="Resume_Prince_DEC_2026.pdf" class="btn btn-resume" aria-haspopup="dialog"><i class="bi bi-file-earmark-text"></i> Preview resume</a>
+            </div>
+          </div>
+          <div class="portrait">
+            <img src="Joyful%20Claymation%20Sherwani%20Portrait.png"
+                 alt="Claymation portrait of Prince Prajapati in a maroon sherwani"
+                 width="1145" height="1374" fetchpriority="high" />
+            <span class="code-tile" aria-hidden="true">&lt;/&gt;</span>
+            <i class="bi bi-database-fill data-tile" aria-hidden="true"></i>
+            <div class="experience-badge"><strong>7+</strong> <span>years of<br>experience</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section section-alt">
         <div class="container">
-          <div class="row align-items-center gy-5">
-            <div class="col-lg-7" data-aos="fade-right">
-              <p class="section-label">Hello, I&apos;m</p>
-              <h1 class="display-4 fw-bold mb-3">Prince Prajapati</h1>
-              <h2 class="hero-title mb-4">
-                <span id="typing-text">PHP Developer | Laravel | Docker | Redis | REST APIs</span>
-                <span class="typing-cursor">|</span>
-              </h2>
-              <p class="hero-tagline mb-4">
-                6+ years of experience in PHP, Laravel, CodeIgniter, WordPress, REST APIs, Redis, Docker, and backend architecture.
-              </p>
-              <div class="d-flex flex-wrap gap-3">
-                <a href="#projects" class="btn btn-primary btn-lg px-4">View Projects</a>
-                <a href="Prince-Resume-Jul-26.pdf" class="btn btn-outline-light btn-lg px-4" download>
-                  Download Resume
-                </a>
+          <div class="section-heading">
+            <p class="section-label">Projects</p>
+            <h2>Selected projects</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/theber-home.png" alt="The BER homepage preview" />
+                <div class="project-body">
+                  <h3><a href="https://theber.com" target="_blank" rel="noreferrer">The BER <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+                  <p>Maintained a real estate platform, integrated REST APIs and Stripe payments, and improved reporting and database performance.</p>
+                  <div class="tech-stack">
+                    <span>Core PHP</span>
+                    <span>MySQL</span>
+                    <span>Stripe</span>
+                    <span>WordPress</span>
+                    <span>REST APIs</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>The real estate platform needed to handle payments, scheduled jobs and reports over a large dataset.</p>
+                    <h4>My contribution</h4>
+                    <p>I connected Stripe and REST APIs in Core PHP, automated recurring work with cron and built reporting modules. I also optimized the MySQL database for high-volume data.</p>
+                  </details>
+                </div>
               </div>
             </div>
-            <div class="col-lg-5" data-aos="fade-left">
-              <div class="hero-card">
-                <div class="hero-card-inner">
-                  <div class="profile-badge">Open for opportunities</div>
-                  <h3 class="mb-3">Building reliable backend systems</h3>
-                  <p>
-                    I design and deliver scalable web applications, API-driven platforms, payment integrations, and high-performance backend solutions for growing businesses.
-                  </p>
-                  <ul class="list-unstyled mb-0">
-                    <li><i class="bi bi-check2-circle text-accent"></i> API development and integrations</li>
-                    <li><i class="bi bi-check2-circle text-accent"></i> Payment gateway and cron automation</li>
-                    <li><i class="bi bi-check2-circle text-accent"></i> Production support and performance tuning</li>
-                  </ul>
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/lakshya.svg" alt="Lakshya English Coaching illustration" data-preview="assets/lakshya-home.png" />
+                <div class="project-body">
+                  <h3><a href="https://lakshyaenglishtests.com.au" target="_blank" rel="noreferrer">Lakshya English Coaching <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+                  <p>Developed a coaching management system with student registration, online testing, and database-driven reporting for an education platform.</p>
+                  <div class="tech-stack">
+                    <span>CodeIgniter</span>
+                    <span>MySQL</span>
+                    <span>Bootstrap</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>The coaching team needed to manage a student from registration through online tests and reporting.</p>
+                    <h4>My contribution</h4>
+                    <p>I built registration and test management in CodeIgniter and used MySQL records to generate reports on student activity.</p>
+                  </details>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/swanbazaar.svg" alt="SwanBazaar storefront illustration" />
+                <div class="project-body">
+                  <h3>SwanBazaar</h3>
+                  <p>Customized a Magento eCommerce platform with catalog management and feature enhancements for a smoother shopping experience.</p>
+                  <div class="tech-stack">
+                    <span>Magento</span>
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>The store needed product catalog updates alongside changes to the shopping experience.</p>
+                    <h4>My contribution</h4>
+                    <p>I managed product listings and customized storefront features in Magento using PHP and MySQL.</p>
+                  </details>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/hub63-home.png" alt="Hub63 homepage preview" />
+                <div class="project-body">
+                  <h3><a href="https://hub63.se" target="_blank" rel="noreferrer">Hub63 <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+                  <p>Managed WooCommerce operations, improved store performance through Cloudflare optimizations, and handled regular maintenance updates.</p>
+                  <div class="tech-stack">
+                    <span>WooCommerce</span>
+                    <span>WordPress</span>
+                    <span>Cloudflare</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>The store needed performance improvements alongside routine WooCommerce operations.</p>
+                    <h4>My contribution</h4>
+                    <p>I worked on two parts of the stack. I optimized delivery through Cloudflare and maintained the WordPress and WooCommerce installation.</p>
+                  </details>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/pct-members.svg" alt="PCT Members project illustration with a location pin and a price tag" />
+                <div class="project-body">
+                  <h3>PCT Members</h3>
+                  <p>Developed a responsive product catalog and deals application with location-based access.</p>
+                  <div class="tech-stack">
+                    <span>Core PHP</span>
+                    <span>MySQL</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>Members needed to browse products and deals on different screen sizes, with access depending on their location.</p>
+                    <h4>My contribution</h4>
+                    <p>I built the catalog and deals features in Core PHP with MySQL and implemented location-based access rules.</p>
+                  </details>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/libertycenter-home.png" alt="Liberty Center homepage preview" />
+                <div class="project-body">
+                  <h3><a href="https://libertycenter.org" target="_blank" rel="noreferrer">Liberty Center <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+                  <p>Performed content updates and UI enhancements for a WordPress-based website to improve the user experience and site performance.</p>
+                  <div class="tech-stack">
+                    <span>WordPress</span>
+                    <span>HTML/CSS</span>
+                    <span>Content Updates</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>The site needed regular content updates while keeping pages easy to use.</p>
+                    <h4>My contribution</h4>
+                    <p>I updated WordPress content and adjusted the interface with HTML and CSS, focusing on usability and page performance.</p>
+                  </details>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="project-card">
+                <img loading="lazy" src="assets/stockrainbow-home.png" alt="Stock Rainbow homepage preview" />
+                <div class="project-body">
+                  <h3><a href="https://stockrainbow.com/" target="_blank" rel="noreferrer">Stock Rainbow <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></h3>
+                  <p>Developed and maintained a WordPress website with a custom booking form, ongoing content updates, and regular security checks and maintenance.</p>
+                  <div class="tech-stack">
+                    <span>WordPress</span>
+                    <span>Booking Form</span>
+                    <span>Security Updates</span>
+                  </div>
+                  <details class="case-study">
+                    <summary>Case study</summary>
+                    <h4>Challenge</h4>
+                    <p>Visitors needed a way to submit a booking request directly on the website.</p>
+                    <h4>My contribution</h4>
+                    <p>I developed a custom booking form in WordPress and maintained the site with content updates and regular security checks.</p>
+                  </details>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="project-invite">
+                <i class="bi bi-lightbulb-fill" aria-hidden="true"></i>
+                <h3>Your project could be next</h3>
+                <p>Need a custom API, a payment integration or help with a slow PHP application?</p>
+                <div class="actions">
+                  <a class="btn btn-primary" href="#contact">Let&rsquo;s talk <i class="bi bi-arrow-down-right"></i></a>
                 </div>
               </div>
             </div>
@@ -115,27 +282,44 @@
 
       <section id="about" class="section">
         <div class="container">
-          <div class="section-heading" data-aos="fade-up">
+          <div class="section-heading">
             <p class="section-label">About Me</p>
-            <h2>Crafting powerful digital experiences</h2>
+            <h2>Building reliable backend systems</h2>
           </div>
           <div class="row g-4 align-items-center">
-            <div class="col-lg-6" data-aos="fade-right">
+            <div class="col-lg-6">
               <p class="lead">
-                I am a results-driven backend developer with 6+ years of experience building scalable web applications, REST APIs, and CMS solutions for startups, education, real estate, and eCommerce businesses.
+                Over the past seven years, I&rsquo;ve built and maintained web applications for education, real estate and eCommerce.
               </p>
               <p>
-                My expertise includes Core PHP, Laravel, CodeIgniter, WordPress, WooCommerce, Magento, MySQL, Redis, Docker, JWT authentication, payment gateway integrations, cron automation, debugging, and production deployment on Linux servers.
+                I work with Core PHP, Laravel, CodeIgniter and WordPress. I build REST APIs, integrate payments, tune MySQL queries and troubleshoot live applications.
               </p>
+              <div class="profile-badges">
+                <span><i class="bi bi-geo-alt-fill"></i> Gurugram, India</span>
+                <a href="https://github.com/prince5444" target="_blank" rel="noreferrer"><i class="bi bi-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/prince-prajapati-india" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+              </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-left">
+            <div class="col-lg-6">
               <div class="about-card">
+                <h3>Education</h3>
                 <ul class="list-unstyled mb-0">
-                  <li><i class="bi bi-arrow-right-circle text-accent"></i> 6+ years of professional experience</li>
-                  <li><i class="bi bi-arrow-right-circle text-accent"></i> Expertise in Core PHP, Laravel, CodeIgniter, WordPress, WooCommerce, and Magento</li>
-                  <li><i class="bi bi-arrow-right-circle text-accent"></i> Strong command of MySQL, REST APIs, JWT, Redis, Docker, and Linux environments</li>
-                  <li><i class="bi bi-arrow-right-circle text-accent"></i> Experience building scalable enterprise and production-grade applications</li>
-                  <li><i class="bi bi-arrow-right-circle text-accent"></i> Skilled in debugging, performance optimization, and backend automation</li>
+                  <li>
+                    <i class="skill-icon bi bi-mortarboard-fill" aria-hidden="true"></i>
+                    <span><strong>B.Sc. in Computer Science and Technology</strong><br>Lucknow University &middot; 2018</span>
+                  </li>
+                  <li>
+                    <i class="skill-icon bi bi-award-fill" aria-hidden="true"></i>
+                    <span><strong>Class XII</strong><br>Uttar Pradesh Board &middot; 2015 &middot; 83%</span>
+                  </li>
+                  <li>
+                    <i class="skill-icon bi bi-book-half" aria-hidden="true"></i>
+                    <span><strong>Class X</strong><br>Uttar Pradesh Board &middot; 2013 &middot; 83%</span>
+                  </li>
+                  <li>
+                    <i class="skill-icon bi bi-translate" aria-hidden="true"></i>
+                    <span><strong>Languages</strong><br>English and Hindi</span>
+                  </li>
                 </ul>
               </div>
             </div>
@@ -145,69 +329,88 @@
 
       <section id="skills" class="section section-alt">
         <div class="container">
-          <div class="section-heading" data-aos="fade-up">
+          <div class="section-heading">
             <p class="section-label">Skills</p>
             <h2>Technologies I work with</h2>
+            <p>Select a technology to see how I use it.</p>
           </div>
           <div class="row g-4">
-            <div class="col-lg-6" data-aos="fade-up">
+            <div class="col-lg-6">
               <div class="skill-group-card">
                 <div class="skill-group-title">
                   <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
                   <h3>Backend</h3>
                 </div>
                 <div class="tech-grid">
-                  <div class="tech-item"><i class="bi bi-filetype-php"></i><span>PHP</span></div>
-                  <div class="tech-item"><i class="bi bi-braces"></i><span>Laravel</span></div>
-                  <div class="tech-item"><i class="bi bi-box-seam"></i><span>CodeIgniter</span></div>
-                  <div class="tech-item"><i class="bi bi-globe2"></i><span>WordPress</span></div>
-                  <div class="tech-item"><i class="bi bi-lightning-charge"></i><span>REST API</span></div>
-                  <div class="tech-item"><i class="bi bi-shield-lock"></i><span>JWT</span></div>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Core PHP development with PHP 5.4, 7.4 and 8.2."><img src="assets/tech/php.svg" alt="" width="34" height="34" /><span>PHP</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Backend applications, API authentication and queued exports."><img src="assets/tech/laravel.svg" alt="" width="34" height="34" /><span>Laravel</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Student registration, online tests and reports for Lakshya."><img src="assets/tech/codeigniter.svg" alt="" width="34" height="34" /><span>CodeIgniter</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Content management, storefronts and custom booking forms."><img src="assets/tech/wordpress.svg" alt="" width="34" height="34" /><span>WordPress</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Connecting mobile clients, payment services and external platforms."><i class="bi bi-lightning-charge"></i><span>REST API</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Token-based API authentication in Laravel."><i class="bi bi-shield-lock"></i><span>JWT</span></button>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="col-lg-6">
               <div class="skill-group-card">
                 <div class="skill-group-title">
                   <div class="skill-icon"><i class="bi bi-database"></i></div>
-                  <h3>Database & Cache</h3>
+                  <h3>Data &amp; infrastructure</h3>
                 </div>
                 <div class="tech-grid">
-                  <div class="tech-item"><i class="bi bi-hdd-stack"></i><span>MySQL</span></div>
-                  <div class="tech-item"><i class="bi bi-server"></i><span>MariaDB</span></div>
-                  <div class="tech-item"><i class="bi bi-speedometer2"></i><span>Redis</span></div>
-                  <div class="tech-item"><i class="bi bi-box"></i><span>Docker</span></div>
-                  <div class="tech-item"><i class="bi bi-cloud"></i><span>Cloudflare</span></div>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Query optimization, application data and reporting."><img src="assets/tech/mysql.svg" alt="" width="34" height="34" /><span>MySQL</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Relational data storage and SQL queries."><img src="assets/tech/mariadb.svg" alt="" width="34" height="34" /><span>MariaDB</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Caching and queue-based Excel exports."><img src="assets/tech/redis.svg" alt="" width="34" height="34" /><span>Redis</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Local development environments with containerized services."><img src="assets/tech/docker.svg" alt="" width="34" height="34" /><span>Docker</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Performance tuning for the Hub63 storefront."><img src="assets/tech/cloudflare.svg" alt="" width="34" height="34" /><span>Cloudflare</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Scheduling recurring tasks on the server."><i class="bi bi-clock" aria-hidden="true"></i><span>Cron jobs</span></button>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="col-lg-6">
               <div class="skill-group-card">
                 <div class="skill-group-title">
                   <div class="skill-icon"><i class="bi bi-window-desktop"></i></div>
                   <h3>Frontend</h3>
                 </div>
                 <div class="tech-grid">
-                  <div class="tech-item"><i class="bi bi-code-square"></i><span>HTML5</span></div>
-                  <div class="tech-item"><i class="bi bi-palette"></i><span>CSS3</span></div>
-                  <div class="tech-item"><i class="bi bi-bootstrap"></i><span>Bootstrap</span></div>
-                  <div class="tech-item"><i class="bi bi-filetype-js"></i><span>JavaScript</span></div>
-                  <div class="tech-item"><i class="bi bi-currency-dollar"></i><span>jQuery</span></div>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Semantic structure for web pages and forms."><img src="assets/tech/html5.svg" alt="" width="34" height="34" /><span>HTML5</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Responsive layouts and interface styling."><img src="assets/tech/css3.svg" alt="" width="34" height="34" /><span>CSS3</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Responsive grids, navigation and interface components."><img src="assets/tech/bootstrap.svg" alt="" width="34" height="34" /><span>Bootstrap</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Client-side interactions and form behavior."><img src="assets/tech/javascript.svg" alt="" width="34" height="34" /><span>JavaScript</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="DOM updates and event handling."><img src="assets/tech/jquery.svg" alt="" width="34" height="34" /><span>jQuery</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Updating page content with asynchronous requests."><i class="bi bi-arrow-repeat" aria-hidden="true"></i><span>AJAX</span></button>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="col-lg-6">
               <div class="skill-group-card">
                 <div class="skill-group-title">
                   <div class="skill-icon"><i class="bi bi-tools"></i></div>
                   <h3>Tools</h3>
                 </div>
                 <div class="tech-grid">
-                  <div class="tech-item"><i class="bi bi-git"></i><span>Git</span></div>
-                  <div class="tech-item"><i class="bi bi-github"></i><span>GitHub</span></div>
-                  <div class="tech-item"><i class="bi bi-terminal"></i><span>Composer</span></div>
-                  <div class="tech-item"><i class="bi bi-ubuntu"></i><span>Linux</span></div>
-                  <div class="tech-item"><i class="bi bi-send"></i><span>Postman</span></div>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Version control for application changes."><img src="assets/tech/git.svg" alt="" width="34" height="34" /><span>Git</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Repository hosting and publishing this portfolio."><img src="assets/tech/github.svg" alt="" width="34" height="34" /><span>GitHub</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="PHP package installation and dependency management."><img src="assets/tech/composer.svg" alt="" width="34" height="34" /><span>Composer</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Linux server management, SSH access and production support."><img src="assets/tech/linux.svg" alt="" width="34" height="34" /><span>Linux/SSH</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Testing endpoints and inspecting API responses."><img src="assets/tech/postman.svg" alt="" width="34" height="34" /><span>Postman</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Unit testing PHP code."><i class="bi bi-check2-square" aria-hidden="true"></i><span>PHPUnit</span></button>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="skill-group-card commerce">
+                <div class="skill-group-title">
+                  <div class="skill-icon"><i class="bi bi-cart"></i></div>
+                  <h3>Commerce &amp; payments</h3>
+                </div>
+                <div class="tech-grid">
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Store management and customization for WordPress."><i class="bi bi-shop" aria-hidden="true"></i><span>WooCommerce</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Product catalog management and storefront customization."><i class="bi bi-bag" aria-hidden="true"></i><span>Magento</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Payment gateway integration for The BER."><i class="bi bi-credit-card" aria-hidden="true"></i><span>Stripe</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Payment gateway for web applications."><i class="bi bi-wallet2" aria-hidden="true"></i><span>Razorpay</span></button>
+                  <button type="button" class="tech-item" aria-pressed="false" data-note="Online payment processing."><i class="bi bi-paypal" aria-hidden="true"></i><span>PayPal</span></button>
                 </div>
               </div>
             </div>
@@ -217,21 +420,49 @@
 
       <section id="learning" class="section section-alt">
         <div class="container">
-          <div class="section-heading" data-aos="fade-up">
-            <p class="section-label">Learning &amp; Current Work</p>
-            <h2>Recent Learning &amp; Current Work</h2>
+          <div class="section-heading">
+            <p class="section-label">Learning</p>
+            <h2>What I&rsquo;m working on</h2>
           </div>
-          <div class="row justify-content-center">
-            <div class="col-lg-8" data-aos="fade-up">
-              <div class="learning-card">
-                <ul class="learning-list">
-                  <li class="learning-item"><i class="bi bi-check2-circle text-accent"></i><span>Redis Queue Based Excel Export</span></li>
-                  <li class="learning-item"><i class="bi bi-check2-circle text-accent"></i><span>Laravel 12 + JWT Authentication</span></li>
-                  <li class="learning-item"><i class="bi bi-check2-circle text-accent"></i><span>Docker Development Environment</span></li>
-                  <li class="learning-item"><i class="bi bi-check2-circle text-accent"></i><span>WSL Ubuntu Setup</span></li>
-                  <li class="learning-item"><i class="bi bi-check2-circle text-accent"></i><span>REST API Architecture</span></li>
-                </ul>
-              </div>
+          <div class="topic-progress" hidden>
+            <span aria-live="polite"></span>
+            <progress aria-label="Topics explored" max="5" value="0"></progress>
+          </div>
+          <div class="row g-3">
+            <div class="col-lg-6">
+              <details class="learning-card">
+                <summary><i class="skill-icon bi bi-file-earmark-spreadsheet" aria-hidden="true"></i><span>Excel exports with Redis</span></summary>
+                <p><strong>How can a user keep working while a large spreadsheet is being generated?</strong></p>
+                <p>I&rsquo;m exploring how to queue an export in Redis, process it in a Laravel worker and notify the user when the file is ready.</p>
+              </details>
+            </div>
+            <div class="col-lg-6">
+              <details class="learning-card">
+                <summary><i class="skill-icon bi bi-shield-lock" aria-hidden="true"></i><span>Laravel 12 &amp; JWT</span></summary>
+                <p><strong>What happens when a token expires during a session?</strong></p>
+                <p>I&rsquo;m working through login, token validation and expiry so an API client knows when to ask the user to sign in again.</p>
+              </details>
+            </div>
+            <div class="col-lg-6">
+              <details class="learning-card">
+                <summary><i class="skill-icon bi bi-box-seam" aria-hidden="true"></i><span>Docker development</span></summary>
+                <p><strong>How can two developers run the same PHP setup?</strong></p>
+                <p>I&rsquo;m looking at how to run PHP, MySQL and Redis together with Docker Compose and keep local data between restarts.</p>
+              </details>
+            </div>
+            <div class="col-lg-6">
+              <details class="learning-card">
+                <summary><i class="skill-icon bi bi-terminal" aria-hidden="true"></i><span>Ubuntu on WSL</span></summary>
+                <p><strong>How can a Windows workstation support a Linux workflow?</strong></p>
+                <p>I&rsquo;m setting up Ubuntu on WSL to run PHP, Composer and command-line tools in a Linux environment.</p>
+              </details>
+            </div>
+            <div class="col-lg-6">
+              <details class="learning-card">
+                <summary><i class="skill-icon bi bi-diagram-3" aria-hidden="true"></i><span>REST API architecture</span></summary>
+                <p><strong>How can web and mobile apps use the same API?</strong></p>
+                <p>I&rsquo;m exploring consistent resource names, pagination and error responses so both clients can handle results the same way.</p>
+              </details>
             </div>
           </div>
         </div>
@@ -239,26 +470,26 @@
 
       <section id="experience" class="section">
         <div class="container">
-          <div class="section-heading" data-aos="fade-up">
+          <div class="section-heading">
             <p class="section-label">Experience</p>
             <h2>Career journey</h2>
           </div>
-          <div class="row g-4">
-            <div class="col-lg-4" data-aos="fade-up">
+          <div class="row timeline">
+            <div class="milestone">
               <div class="experience-card">
                 <span class="experience-year">Feb 2024 - Present</span>
                 <h3>PHP Developer</h3>
-                <h4>SphereIndia Solution Services Pvt. Ltd.</h4>
+                <h4>Sphere India Solution Services Pvt. Ltd. &middot; Gurugram</h4>
                 <ul>
-                  <li>Lead backend development for enterprise PHP/Laravel applications serving thousands of users</li>
-                  <li>Architect and implement REST APIs consumed by mobile and third-party systems</li>
-                  <li>Optimize MySQL queries and schemas, improving execution time by up to 40%</li>
-                  <li>Integrate Stripe, CRM, and marketing APIs with third-party services</li>
+                  <li>Develop and maintain PHP applications and coordinate production fixes with the team</li>
+                  <li>Build and integrate REST APIs for web, mobile and third-party services</li>
+                  <li>Optimize MySQL queries and database structures to improve application performance</li>
+                  <li>Integrate Stripe payments and external services</li>
                   <li>Configure cron automation, resolve production issues, and support deployments</li>
                 </ul>
               </div>
             </div>
-            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="milestone">
               <div class="experience-card">
                 <span class="experience-year">Apr 2022 - Jan 2024</span>
                 <h3>PHP Developer</h3>
@@ -271,15 +502,15 @@
                 </ul>
               </div>
             </div>
-            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="milestone">
               <div class="experience-card">
-                <span class="experience-year">Feb 2019 - Mar 2022</span>
-                <h3>Junior PHP Developer</h3>
+                <span class="experience-year">Jan 2019 - Mar 2022</span>
+                <h3>PHP Developer</h3>
                 <h4>Samaarambh Techno Management Pvt. Ltd.</h4>
                 <ul>
                   <li>Developed dynamic web applications using Core PHP and CodeIgniter</li>
                   <li>Built and customized WordPress and WooCommerce websites for eCommerce clients</li>
-                  <li>Wrote clean, documented PHP code following MVC patterns</li>
+                  <li>Worked with MySQL, AJAX and Git on application enhancements</li>
                   <li>Handled bug fixes, UI enhancements, and MySQL-backed feature work</li>
                 </ul>
               </div>
@@ -287,167 +518,97 @@
           </div>
 
           <div class="stats-row mt-5">
-            <div class="stat-card" data-aos="zoom-in">
-              <h3 class="counter" data-target="6" data-suffix="+">0</h3>
-              <p>Years Experience</p>
+            <div class="stat-card">
+              <h3 class="counter" data-target="7" data-suffix="+">7+</h3>
+              <p>Years of experience</p>
             </div>
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="50">
-              <h3 class="counter" data-target="10" data-suffix="+">0</h3>
-              <p>Projects Delivered</p>
+            <div class="stat-card">
+              <h3 class="counter" data-target="15" data-suffix="+">15+</h3>
+              <p>Projects delivered</p>
             </div>
-            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
-              <h3 class="counter" data-target="100" data-suffix="%">0</h3>
-              <p>Client Satisfaction</p>
+            <div class="stat-card">
+              <h3 class="counter" data-target="3">3</h3>
+              <p>Companies</p>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section section-alt">
-        <div class="container">
-          <div class="section-heading" data-aos="fade-up">
-            <p class="section-label">Projects</p>
-            <h2>Selected work & delivered solutions</h2>
-          </div>
-          <div class="row g-4">
-            <div class="col-lg-6" data-aos="fade-up">
-              <a href="https://theber.com" target="_blank" rel="noreferrer" class="project-card-link">
-                <div class="project-card">
-                  <img src="assets/theber-home.png" alt="The BER homepage preview" />
-                  <div class="project-body">
-                    <h3>The BER</h3>
-                    <p>Built a real estate platform with REST API integrations, Stripe payments, cron automation, reporting modules, and database optimization for high-volume traffic.</p>
-                    <div class="tech-stack">
-                      <span>Core PHP</span>
-                      <span>MySQL</span>
-                      <span>Stripe</span>
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-              <a href="https://lakshyaenglishtests.com.au" target="_blank" rel="noreferrer" class="project-card-link">
-                <div class="project-card">
-                  <img src="assets/lakshya-home.png" alt="Lakshya English Coaching homepage preview" />
-                  <div class="project-body">
-                    <h3>Lakshya English Coaching</h3>
-                    <p>Developed a coaching management system with student registration, online testing, and database-driven reporting for an education platform.</p>
-                    <div class="tech-stack">
-                      <span>CodeIgniter</span>
-                      <span>MySQL</span>
-                      <span>Bootstrap</span>
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
-              <div class="project-card">
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' rx='24' fill='%230f172a'/%3E%3Crect x='80' y='90' width='640' height='320' rx='18' fill='%231b273a'/%3E%3Crect x='120' y='130' width='240' height='140' rx='12' fill='%233F72AF'/%3E%3Crect x='400' y='140' width='260' height='24' rx='12' fill='%23dbeafe'/%3E%3Crect x='400' y='180' width='220' height='18' rx='9' fill='%237dd3fc'/%3E%3Crect x='400' y='220' width='180' height='18' rx='9' fill='%237dd3fc'/%3E%3Crect x='120' y='320' width='540' height='20' rx='10' fill='%23a5d8ff'/%3E%3C/svg%3E" alt="SwanBazaar project preview" />
-                <div class="project-body">
-                  <h3>SwanBazaar</h3>
-                  <p>Customized a Magento eCommerce platform with catalog management and feature enhancements for a smoother shopping experience.</p>
-                  <div class="tech-stack">
-                    <span>Magento</span>
-                    <span>PHP</span>
-                    <span>MySQL</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-              <a href="https://hub63.se" target="_blank" rel="noreferrer" class="project-card-link">
-                <div class="project-card">
-                  <img src="assets/hub63-home.png" alt="Hub63 homepage preview" />
-                  <div class="project-body">
-                    <h3>Hub63</h3>
-                    <p>Managed WooCommerce operations, improved store performance through Cloudflare optimizations, and handled regular maintenance updates.</p>
-                    <div class="tech-stack">
-                      <span>WooCommerce</span>
-                      <span>WordPress</span>
-                      <span>Cloudflare</span>
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
-              <a href="https://libertycenter.org" target="_blank" rel="noreferrer" class="project-card-link">
-                <div class="project-card">
-                  <img src="assets/libertycenter-home.png" alt="Liberty Center homepage preview" />
-                  <div class="project-body">
-                    <h3>Liberty Center</h3>
-                    <p>Performed content updates and UI enhancements for a WordPress-based website to improve the user experience and site performance.</p>
-                    <div class="tech-stack">
-                      <span>WordPress</span>
-                      <span>HTML/CSS</span>
-                      <span>Content Updates</span>
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
-              <a href="https://stockrainbow.com/" target="_blank" rel="noreferrer" class="project-card-link">
-                <div class="project-card">
-                  <img src="assets/stockrainbow-home.png" alt="Stock Rainbow homepage preview" />
-                  <div class="project-body">
-                    <h3>Stock Rainbow</h3>
-                    <p>Developed and maintained a WordPress website with a custom booking form, ongoing content updates, and regular security checks and maintenance.</p>
-                    <div class="tech-stack">
-                      <span>WordPress</span>
-                      <span>Booking Form</span>
-                      <span>Security Updates</span>
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-          </div>
-          <div class="mt-5" data-aos="fade-up">
-            <p class="mb-2" style="color: #f8fafc; font-size: 1rem; line-height: 1.8;">
-              From backend development and API integrations to debugging, performance tuning, and production support, these projects reflect the kind of solutions I build for growing businesses.
-            </p>
-            <p class="mb-0" style="color: #f8fafc; font-size: 1rem; line-height: 1.8;">
-              And many more projects across eCommerce, education, real estate, and enterprise platforms.
-            </p>
           </div>
         </div>
       </section>
 
       <section id="contact" class="section">
         <div class="container">
-          <div class="section-heading" data-aos="fade-up">
-            <p class="section-label">Contact</p>
-            <h2>Let&apos;s build something great</h2>
-          </div>
-          <div class="row justify-content-center">
-            <div class="col-lg-8" data-aos="fade-up">
-              <div class="contact-card text-center">
-                <h3>Get in touch</h3>
-                <p>
-                  Have a project in mind or want to discuss an opportunity? I’d love to hear from you.
-                </p>
-                <ul class="list-unstyled contact-links">
-                  <li><i class="bi bi-envelope-fill text-accent"></i> sur.pri3@gmail.com</li>
-                  <li><i class="bi bi-envelope-fill text-accent"></i> dev.prince1504@gmail.com</li>
-                  <li><i class="bi bi-telephone-fill text-accent"></i> +91 9889675444</li>
-                  <li><i class="bi bi-linkedin text-accent"></i> linkedin.com/in/prince-prajapati-india</li>
-                </ul>
+          <div class="contact-card">
+            <div class="section-heading">
+              <p class="section-label">Contact</p>
+              <h2>Let&rsquo;s build something great</h2>
+              <p>Have a project or a role in mind? Tell me what you&rsquo;re building and where you need help.</p>
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <a href="mailto:sur.pri3@gmail.com">
+                    <small><i class="bi bi-envelope-fill" aria-hidden="true"></i> Primary email</small>
+                    <span>sur.pri3@gmail.com</span>
+                  </a>
+                </div>
+                <div class="contact-method">
+                  <a href="mailto:dev.prince1504@gmail.com">
+                    <small><i class="bi bi-envelope-fill" aria-hidden="true"></i> Alternate email</small>
+                    <span>dev.prince1504@gmail.com</span>
+                  </a>
+                </div>
+                <div class="contact-method">
+                  <a href="tel:+919889675444">
+                    <small><i class="bi bi-telephone-fill" aria-hidden="true"></i> Phone</small>
+                    <span>+91 9889675444</span>
+                  </a>
+                </div>
+                <div class="contact-method">
+                  <a href="https://www.linkedin.com/in/prince-prajapati-india" target="_blank" rel="noreferrer">
+                    <small><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</small>
+                    <span>Prince Prajapati <i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
+                  </a>
+                </div>
               </div>
             </div>
+            <img src="assets/contact.svg" loading="lazy" alt="" width="440" height="380" />
           </div>
         </div>
       </section>
     </main>
 
+    <button class="quick-connect" type="button" popovertarget="connect" aria-label="Quick contact">
+      <i class="bi bi-chat-dots-fill" aria-hidden="true"></i>
+    </button>
+    <div id="connect" popover>
+      <h3>Get in touch</h3>
+      <a href="mailto:sur.pri3@gmail.com"><i class="bi bi-envelope"></i> Email Prince</a>
+      <a href="tel:+919889675444"><i class="bi bi-telephone"></i> Call</a>
+      <a href="https://www.linkedin.com/in/prince-prajapati-india" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+    </div>
+
+    <dialog id="resume" aria-label="Prince Prajapati resume">
+      <div class="preview-bar">
+        <a href="Resume_Prince_DEC_2026.pdf" target="_blank" rel="noreferrer">Open PDF</a>
+        <a href="Resume_Prince_DEC_2026.pdf" download><i class="bi bi-download"></i> Download</a>
+        <button type="button" class="preview-close" aria-label="Close resume" autofocus>&times;</button>
+      </div>
+      <iframe title="Prince Prajapati resume PDF"></iframe>
+    </dialog>
+
+    <dialog id="preview" aria-labelledby="preview-title">
+      <div class="preview-bar">
+        <button type="button" data-step="-1" aria-label="Previous project">&larr;</button>
+        <button type="button" data-step="1" aria-label="Next project">&rarr;</button>
+        <span aria-live="polite"></span>
+        <button type="button" class="preview-close" aria-label="Close preview" autofocus>&times;</button>
+      </div>
+      <div class="preview-content"></div>
+    </dialog>
+
     <footer class="footer">
       <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
         <p class="mb-0">© 2026 Prince Prajapati. All rights reserved.</p>
         <div class="social-links">
-          <a href="https://www.linkedin.com/in/prince-prajapati-india" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i></a>
-          <a href="mailto:sur.pri3@gmail.com"><i class="bi bi-envelope-fill"></i></a>
+          <a aria-label="LinkedIn" href="https://www.linkedin.com/in/prince-prajapati-india" target="_blank" rel="noreferrer"><i class="bi bi-linkedin"></i></a>
+          <a aria-label="Email Prince" href="mailto:sur.pri3@gmail.com"><i class="bi bi-envelope-fill"></i></a>
         </div>
       </div>
       <a href="#home" class="back-to-top" aria-label="Back to top">
@@ -456,7 +617,6 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

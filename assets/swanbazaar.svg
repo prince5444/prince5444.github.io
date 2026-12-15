@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff1db"/><stop offset="1" stop-color="#ffb4a7"/></linearGradient>
+    <linearGradient id="bag" x2=".3" y2="1"><stop stop-color="#b098ff"/><stop offset="1" stop-color="#6033bc"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <g font-family="Arial,sans-serif" fill="#392345">
+    <text x="56" y="196" font-size="54" font-weight="700">SwanBazaar</text>
+    <text x="59" y="244" font-size="25">Magento storefront</text>
+  </g>
+  <ellipse cx="600" cy="335" rx="123" ry="16" fill="#501728" opacity=".13"/>
+  <g transform="rotate(8 590 200)">
+    <path d="M500 122H690L715 292Q720 325 689 325H501Q470 325 475 292Z" fill="url(#bag)"/>
+    <path d="M541 146V111A54 54 0 0 1 649 111V146" stroke="#56349d" stroke-width="19" stroke-linecap="round" fill="none"/>
+    <path d="M539 219Q595 300 651 219" stroke="white" stroke-width="15" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="704" cy="121" r="42" fill="#ff9644"/>
+  <path d="M687 121H721M704 104V138" stroke="white" stroke-width="10" stroke-linecap="round"/>
+</svg>

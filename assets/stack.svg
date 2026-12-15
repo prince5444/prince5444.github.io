@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 540">
+  <defs>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#b297ff"/><stop offset=".48" stop-color="#6840e9"/><stop offset="1" stop-color="#321e88"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#a887ff"/><stop offset=".05" stop-color="#432997"/><stop offset=".46" stop-color="#7341f7"/>
+      <stop offset=".5" stop-color="#ccaaff"/><stop offset=".54" stop-color="#4920b7"/><stop offset=".94" stop-color="#201050"/><stop offset="1" stop-color="#9056fa"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="12"/></filter>
+    <pattern id="grid" width="80" height="44" patternUnits="userSpaceOnUse">
+      <path d="M0 22 40 0 80 22 40 44Z" fill="none" stroke="#b695ff" stroke-opacity=".22"/>
+    </pattern>
+    <radialGradient id="fade"><stop stop-color="white"/><stop offset="1"/></radialGradient>
+    <mask id="mask"><rect width="600" height="540" fill="url(#fade)"/></mask>
+    <path id="face" d="M-171 -13 -24 -94 Q0 -107 24 -94 L171 -13 Q195 0 171 13 L24 94 Q0 107 -24 94 L-171 13 Q-195 0 -171 -13Z"/>
+    <g id="layer">
+      <use xlink:href="#face" y="33" fill="#7943ff" filter="url(#blur)"/>
+      <path d="M-183 0V24 Q-183 32 -171 38 L-24 119 Q0 132 24 119 L171 38 Q183 32 183 24V0" fill="url(#edge)" stroke="#b690ff"/>
+      <use xlink:href="#face" fill="url(#glass)" stroke="#e5d7ff" stroke-width="2"/>
+      <use xlink:href="#face" transform="scale(.91)" fill="url(#grid)" stroke="#eee2ff" stroke-opacity=".35"/>
+      <path d="M-154 36l32 18m9 5 3 2m9 5 3 2" stroke="#ede5ff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M76 78l72 -40" stroke="#ae86ff" stroke-width="3" stroke-dasharray="2 5"/>
+    </g>
+    <g id="wires" stroke="#a583ff" fill="none">
+      <path d="M205 212 62 134V90M224 298 53 392V443M168 265 84 219H22M263 398 132 470H81"/>
+      <g fill="#d7caff"><circle cx="62" cy="90" r="4"/><circle cx="53" cy="443" r="4"/><circle cx="22" cy="219" r="4"/><circle cx="81" cy="470" r="4"/></g>
+    </g>
+  </defs>
+  <rect width="600" height="540" fill="url(#grid)" mask="url(#mask)"/>
+  <use xlink:href="#wires"/><use xlink:href="#wires" transform="translate(600 0) scale(-1 1)"/>
+  <use xlink:href="#layer" x="300" y="363"/>
+  <use xlink:href="#layer" x="300" y="264"/>
+  <use xlink:href="#layer" x="300" y="165"/>
+  <path d="M259 139 221 165 259 191M341 139 379 165 341 191M317 128 283 202" stroke="white" fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
