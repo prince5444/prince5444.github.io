@@ -243,6 +243,9 @@ document.addEventListener('DOMContentLoaded', () => {
     preview.querySelector('.preview-bar span').textContent =
       `${current + 1} / ${cards.length} · ${title.textContent.trim()}`;
     preview.scrollTop = 0;
+    document.dispatchEvent(new CustomEvent('project-preview', {
+      detail: cards[current].querySelector('h3').textContent.trim()
+    }));
   }
 
   cards.forEach((card, index) => {
