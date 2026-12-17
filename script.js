@@ -236,7 +236,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     image.loading = 'eager';
     const details = card.querySelector('.project-body').cloneNode(true);
-    details.querySelector('details').open = true;
+    const caseStudy = details.querySelector('details');
+    if (caseStudy) caseStudy.open = true;
     const title = details.querySelector('h3');
     title.id = 'preview-title';
     preview.querySelector('.preview-content').replaceChildren(image, details);
