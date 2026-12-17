@@ -223,7 +223,7 @@ document.addEventListener('DOMContentLoaded', () => {
   updateTopics();
 
   const preview = document.querySelector('#preview');
-  const cards = [...document.querySelectorAll('#projects .project-card')];
+  const cards = [...document.querySelectorAll('#projects .project-card, #demos .project-card')];
   let current = 0;
 
   function showProject(index) {
